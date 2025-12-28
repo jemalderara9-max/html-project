@@ -1,34 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <link rel="stylesheet" href="d.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Personal Profile - One Page</title>
+    <style>
+        /* Optional: Adding some spacing so sections are easier to see */
+        section {
+            padding: 60px 20px;
+            border-bottom: 1px solid #ccc;
+            min-height: 80vh;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            background: white;
+            width: 100%;
+            padding: 10px;
+            border-bottom: 2px solid #000;
+        }
+    </style>
 </head>
 <body>
-    <header>derara</header>
-    <nav><a href="#">home
 
-
-
+    <nav>
+        <a href="#home">Home</a> | 
+        <a href="#about">About</a> | 
+        <a href="#contact">Contact</a>
     </nav>
-    
-        <h2>gvgvuvhgcyghvvggv</h2>
-    </main>
-    <section>
 
-        <p>
-            tyugyuf7guyug
-        </p>
+    <section id="home">
+        <h1>Welcome to My Profile</h1>
+        <h2>A Little Bit About Me</h2>
+        
+        <p>Hello! I am building this website to practice my HTML skills. I am excited to learn more about web development.</p>
+
+        <h3>My Photo</h3>
+        <img src="assets/profile.jpg" alt="Profile Picture" width="200">
+
+        <h3>Skills & Hobbies</h3>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>Problem Solving</li>
+            <li>Photography</li>
+            <li>Playing Guitar</li>
+        </ul>
     </section>
-    <article>
 
-        <p>
-            uf7tvgytfvyu
-        </p>
-    </article>
-    <main>
-        <footer></footer>
+    <section id="about">
+        <h1>All About Me</h1>
+        <p>I have a background in creative arts but have recently decided to pivot into the tech industry.</p>
+        <p>When I am not coding, I enjoy exploring nature and reading about history.</p>
+
+        <h2>Background Overview</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Education</th>
+                    <th>Skills</th>
+                    <th>Experience</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>University of Web Tech</td>
+                    <td>Frontend Dev</td>
+                    <td>Junior Designer (2 years)</td>
+                </tr>
+                <tr>
+                    <td>Coding Bootcamp</td>
+                    <td>Git & Version Control</td>
+                    <td>Freelance Developer</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <a href="#home">Back to Top</a>
+    </section>
+
+    <section id="contact">
+        <h1>Get In Touch</h1>
+        <p>Please fill out the form below to send me a message.</p>
+
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
 </body>
 </html>
