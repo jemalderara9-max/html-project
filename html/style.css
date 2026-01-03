@@ -1,12 +1,32 @@
 body {     
-    background-color: hsl(0, 0%, 94%); 
+    background-color: lch(71.95% 93.39 138.43); 
     font-family: Arial, sans-serif; 
     margin: 20px; 
+    header {     
+    background-color: hsl(210, 50%, 95%);   
+    padding: 10px; 
+    border-radius: 5px;
+    text-align: center;
+    nav-down: auto;
+    nav ul {     
+    list-style-type: none;
+    nav li {
+    display: inline; 
+    margin-right: 15px;
+    input[type="text"], input[type="email"], textarea {     
+    width: 100%;
+    padding: 8px; 
+    margin: 5px 0 10px 0;
+    border: 1px solid hsl(0, 0%, 80%);
+    border-radius: 4px;
+    
 }h1 {     
     color: hsl(210, 50%, 40%); 
 } 
     text-align: center; 
-  
+  size: 24px; 
+    margin-bottom: 10px;
+    column-gap: 15px;
 p {     
     font-size: 16px; 
     line-height: 1.5; 
@@ -37,4 +57,30 @@ div.container {
     background-color: hwb(209 0% 0%);
 #td:hover {
     background-color: hsl(210, 50%, 90%);   
+}
+#th {     
+    background-color: hsl(210, 50%, 80%); 
+    color: hsl(0, 0%, 100%); 
+    padding: 10px; 
+} 
+    font-weight: bold; 
+}  
+#s {     
+    margin-top: 20px; 
+    padding: 5px; 
+    color: hwb(0 29% 7%); 
+    border-radius: 4px;
+}
+#t {     
+    font-size: 14px; 
+    padding: 5px;
+    color: lab(55.3% 69.59 44.87); 
+    margin-top: 30px;
+    border-radius: 4px;
+}
+#c {     
+    color: lch(54.33% 88.79 37.5); 
+     
+    padding: 5px; 
+    border-radius: 4px; 
 }
