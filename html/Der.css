@@ -1,0 +1,165 @@
+#{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+background-color: #f4f4f4;
+margin-left: 10px;
+padding-left: 20px;
+}
+header{
+    background: #50b3a2;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+
+}
+header p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+header nav ul li {
+    display: inline;
+    padding:  15px;
+}
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+header nav a:hover {
+    text-decoration: underline;
+}
+section {
+    padding: 40px;
+max-width: 1000px;
+margin: auto;
+}
+h2 {
+    font-size: 28px;
+    color: oklab(62.016000000000005% 0.1794 0.08381);
+    margin-bottom: 20px;
+    text-align: center;
+}
+.hero {
+    background: #e2e2e2;
+
+    text-align: center;
+    border-radius: 10px;
+}
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+button {
+    background: #50b3a2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+button:hover {
+    background: hsl(241, 82%, 26%);
+}
+button:active {
+    background: hwb(124 4% 64%);
+}
+.courses {
+    background-color: hsla(0, 33%, 84%, 0.662);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid hsl(0, 15%, 46%);
+}
+ .courses {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+.courses h3 {
+    color: rgb(178, 127, 255);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.course {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    background-color: #e2e2e2;
+}
+.course p {
+    color: lab(84.44% 0.11 79.48);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.course ul {
+    list-style: disc;
+    margin-left: 20px;
+} 
+.course  li {
+    color: hwb(1 11% 25%);;
+    margin: bottom 5px;;
+}
+.data {
+    background-color: hsl(120, 20%, 90%);
+
+    
+}   
+form {
+    max-width: 500px;
+    margin: auto;
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 8px;
+}
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: blueviolet;
+}
+input,select,textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+input:focus,
+select:focus
+textarea:focus {
+    outline: 1px solid hsl(12, 97%, 47%);
+    
+}
+footer {
+    background: hsl(242, 80%, 39%);
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+footer p {
+    margin: 10px 0;
+
+}   
+address p {
+    margin: 10px 0;
+}
